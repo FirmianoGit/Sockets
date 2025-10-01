@@ -1,0 +1,14 @@
+# Node
+node_modules/
+.env
+.DS_Store
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Sistema
+Thumbs.db
